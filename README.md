@@ -63,3 +63,5 @@ Unfortunately couldn't upload here. giving google drive link.
 ## Download link
 * **[https://drive.google.com/file/d/1n39iG44lTiDdDW9UIWBAVaoi3U27aeWO/view?usp=sharing]
 
+Game is fully playable 
+
